@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearthbook — the household money book</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%231e6b4f'/%3E%3Ctext%20x='16'%20y='23'%20font-size='19'%20font-family='Georgia,serif'%20text-anchor='middle'%20fill='%23f4f1e9'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">H</span>
+      <span class="brand-name">Hearthbook</span>
+    </div>
+    <nav id="nav" aria-label="Main">
+      <a href="#/" data-route="/">Overview</a>
+      <a href="#/transactions" data-route="/transactions">Transactions</a>
+      <a href="#/budgets" data-route="/budgets">Budgets</a>
+      <a href="#/bills" data-route="/bills">Bills <span class="lbl-long">&amp; Goals</span></a>
+      <a href="#/reports" data-route="/reports">Reports</a>
+    </nav>
+    <div class="side-foot">
+      <button id="resetData" class="linklike" type="button">Reset demo data</button>
+      <p class="side-note">5 months of a demo family budget, kept in this browser.</p>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="month-switch" id="monthSwitch"></div>
+      <div class="top-actions">
+        <button id="addBtn" class="btn btn-primary" type="button">+ Add transaction</button>
+      </div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<button class="fab" id="fabBtn" type="button" aria-label="Add transaction">+</button>
+<div id="modalRoot"></div>
+<div id="toastRoot" aria-live="polite"></div>
+<script type="module" src="/main.js"></script>
+</body>
+</html>
